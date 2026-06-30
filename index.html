@@ -1,0 +1,1133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amritsariyat Restaurant | Pure Vegetarian Punjabi Dining Near City Palace, Udaipur</title>
+<meta name="description" content="Amritsariyat Restaurant — tandoor-fired Amritsari kulchas and rich Punjabi gravies, near City Palace in Udaipur's old city. Pure vegetarian. Open daily 9:45 AM – 11:00 PM.">
+<meta property="og:title" content="Amritsariyat Restaurant — Udaipur">
+<meta property="og:description" content="Authentic Punjabi vegetarian dining near City Palace, Udaipur.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%231C120D'/%3E%3Cpath d='M50 22c8 16-8 20-8 32a16 16 0 1 0 32 0c0-8-4-12-4-20 8 4 12 16 12 28a28 28 0 1 1-64 0c0-16 12-28 32-40z' fill='%23E8702E'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Karla:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ============================= TOKENS ============================= */
+:root{
+  --char-950:#1C120D;
+  --clay-800:#3A2218;
+  --clay-700:#4A2C1F;
+  --ember-600:#C2451F;
+  --ember-500:#D6552B;
+  --ember-400:#E8702E;
+  --ember-300:#F4A05F;
+  --brass-400:#B8924A;
+  --brass-300:#D2B679;
+  --sand-50:#F7EFE3;
+  --sand-100:#EFE2CB;
+  --sand-200:#E6D4AE;
+  --dusk-600:#3C5564;
+  --ink-900:#241A12;
+  --ink-600:#6B5848;
+  --white:#FFFFFF;
+  --shadow-sm:0 2px 10px rgba(28,18,13,0.08);
+  --shadow-md:0 10px 30px rgba(28,18,13,0.14);
+  --shadow-lg:0 24px 60px rgba(28,18,13,0.28);
+  --radius-sm:10px;
+  --radius-md:18px;
+  --radius-lg:28px;
+  --font-display:'Fraunces', serif;
+  --font-body:'Karla', sans-serif;
+  --ease:cubic-bezier(.22,.8,.32,1);
+}
+
+/* ============================= RESET ============================= */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:var(--font-body);
+  background:var(--sand-50);
+  color:var(--ink-900);
+  line-height:1.65;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+img,svg{display:block;max-width:100%;}
+a{color:inherit;text-decoration:none;}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit;}
+ul{list-style:none;}
+::selection{background:var(--ember-400);color:var(--sand-50);}
+::-webkit-scrollbar{width:10px;}
+::-webkit-scrollbar-track{background:var(--sand-100);}
+::-webkit-scrollbar-thumb{background:var(--brass-400);border-radius:10px;}
+:focus-visible{outline:2.5px solid var(--ember-500);outline-offset:3px;}
+
+.icon{width:22px;height:22px;flex-shrink:0;}
+.icon-sm{width:16px;height:16px;}
+.icon-lg{width:30px;height:30px;}
+
+/* ============================= TYPE ============================= */
+h1,h2,h3,h4{font-family:var(--font-display);font-weight:600;line-height:1.12;color:var(--ink-900);letter-spacing:-0.01em;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:10px;
+  font-family:var(--font-body);font-weight:700;font-size:0.74rem;
+  letter-spacing:0.22em;text-transform:uppercase;color:var(--ember-600);
+  margin-bottom:18px;
+}
+.eyebrow::before{content:'';width:26px;height:1.5px;background:var(--ember-500);display:inline-block;}
+.dark-section .eyebrow{color:var(--ember-300);}
+.dark-section .eyebrow::before{background:var(--ember-400);}
+
+.section-head{max-width:680px;margin:0 auto 56px;text-align:center;}
+.section-head h2{font-size:clamp(2.1rem,4.2vw,3.1rem);}
+.section-head p{margin-top:18px;color:var(--ink-600);font-size:1.05rem;}
+.dark-section .section-head h2{color:var(--sand-50);}
+.dark-section .section-head p{color:#D8C2AE;}
+
+.ember-rule{
+  width:120px;height:2px;margin:24px auto 0;border-radius:2px;
+  background:linear-gradient(90deg, transparent, var(--ember-500) 50%, transparent);
+}
+
+/* ============================= LAYOUT ============================= */
+.container{max-width:1180px;margin:0 auto;padding:0 28px;}
+section{padding:108px 0;}
+.alt-bg{background:var(--sand-100);}
+.dark-section{background:var(--char-950);color:var(--sand-50);}
+
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .9s var(--ease), transform .9s var(--ease);}
+.reveal.in-view{opacity:1;transform:none;}
+.reveal-stagger > *{transition-delay:calc(var(--i,0) * 90ms);}
+
+@media (prefers-reduced-motion: reduce){
+  *{animation-duration:0.01ms !important;animation-iteration-count:1 !important;transition-duration:0.2s !important;}
+  html{scroll-behavior:auto;}
+  .reveal{opacity:1;transform:none;}
+}
+
+/* ============================= BUTTONS ============================= */
+.btn{
+  display:inline-flex;align-items:center;gap:10px;
+  padding:15px 30px;border-radius:999px;font-weight:600;font-size:0.95rem;
+  transition:transform .35s var(--ease), box-shadow .35s var(--ease), background .35s var(--ease);
+  white-space:nowrap;
+}
+.btn-primary{
+  background:linear-gradient(135deg, var(--ember-400), var(--ember-600));
+  color:var(--sand-50);
+  box-shadow:0 12px 28px rgba(198,69,29,0.38);
+}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 18px 36px rgba(198,69,29,0.48);}
+.btn-outline{
+  border:1.5px solid rgba(247,239,227,0.55);
+  color:var(--sand-50);
+  background:rgba(247,239,227,0.05);
+}
+.btn-outline:hover{background:rgba(247,239,227,0.14);transform:translateY(-3px);}
+.btn-outline.on-light{border-color:var(--ink-900);color:var(--ink-900);background:transparent;}
+.btn-outline.on-light:hover{background:var(--ink-900);color:var(--sand-50);}
+
+/* ============================= NAV ============================= */
+.nav{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  padding:26px 0;transition:padding .4s var(--ease), background .4s var(--ease), box-shadow .4s var(--ease);
+}
+.nav.scrolled{padding:14px 0;background:rgba(28,18,13,0.92);backdrop-filter:blur(10px);box-shadow:0 8px 24px rgba(0,0,0,0.25);}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;}
+.logo{font-family:var(--font-display);font-size:1.5rem;font-weight:700;color:var(--sand-50);letter-spacing:0.01em;display:flex;flex-direction:column;line-height:1.05;}
+.logo span{font-family:var(--font-body);font-weight:400;font-size:0.62rem;letter-spacing:0.32em;text-transform:uppercase;color:var(--ember-300);margin-top:3px;}
+.nav-menu{display:flex;align-items:center;gap:34px;}
+.nav-menu a{font-size:0.92rem;font-weight:500;color:var(--sand-100);position:relative;padding:4px 0;}
+.nav-menu a::after{content:'';position:absolute;left:0;bottom:-2px;width:0;height:1.5px;background:var(--ember-400);transition:width .35s var(--ease);}
+.nav-menu a:hover::after{width:100%;}
+.nav-actions{display:flex;align-items:center;gap:18px;}
+.nav-phone{display:flex;align-items:center;gap:8px;font-weight:600;font-size:0.92rem;color:var(--sand-50);border:1px solid rgba(247,239,227,0.3);padding:9px 16px;border-radius:999px;transition:background .3s;}
+.nav-phone:hover{background:rgba(247,239,227,0.1);}
+.nav-phone .icon{width:16px;height:16px;color:var(--ember-300);}
+.nav-toggle{display:none;flex-direction:column;gap:5px;width:30px;}
+.nav-toggle span{display:block;height:2px;width:100%;background:var(--sand-50);transition:transform .35s var(--ease), opacity .35s var(--ease);}
+.nav-toggle.open span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.nav-toggle.open span:nth-child(2){opacity:0;}
+.nav-toggle.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+/* ============================= HERO ============================= */
+.hero{
+  position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;
+  overflow:hidden;
+  background:radial-gradient(ellipse at 50% 38%, var(--clay-700) 0%, #2A1A12 42%, var(--char-950) 78%);
+}
+.hero::before{
+  content:'';position:absolute;inset:0;z-index:1;opacity:0.5;
+  background:
+    repeating-linear-gradient(115deg, rgba(232,112,46,0.05) 0 1px, transparent 1px 64px),
+    repeating-linear-gradient(25deg, rgba(184,146,74,0.04) 0 1px, transparent 1px 64px);
+}
+#hero-canvas{position:absolute;inset:0;width:100%;height:100%;z-index:2;}
+.hero::after{
+  content:'';position:absolute;inset:0;z-index:3;pointer-events:none;
+  background:linear-gradient(180deg, rgba(28,18,13,0) 38%, rgba(20,12,9,0.92) 100%);
+}
+.hero-content{position:relative;z-index:4;text-align:center;max-width:760px;padding:150px 28px 60px;}
+.hero-content .eyebrow{color:var(--ember-300);justify-content:center;}
+.hero-content .eyebrow::before{background:var(--ember-400);}
+.hero h1{
+  font-size:clamp(3.1rem,9vw,6.4rem);color:var(--sand-50);font-weight:700;
+  text-shadow:0 4px 40px rgba(232,112,46,0.25);
+}
+.hero h1 em{
+  display:block;font-style:italic;font-weight:400;font-size:0.32em;color:var(--ember-300);
+  letter-spacing:0.06em;margin-top:6px;
+}
+.hero-tagline{
+  margin:28px auto 38px;max-width:540px;color:#E7D7C4;font-size:1.12rem;font-weight:300;
+}
+.hero-ctas{display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap;margin-bottom:38px;}
+.hero-ratings{display:flex;align-items:center;justify-content:center;gap:28px;flex-wrap:wrap;color:#D8C2AE;font-size:0.9rem;font-weight:500;}
+.hero-ratings .r-item{display:flex;align-items:center;gap:8px;}
+.hero-ratings .icon{width:16px;height:16px;color:var(--ember-300);}
+.hero-ratings b{color:var(--sand-50);font-weight:700;}
+.scroll-cue{
+  position:absolute;bottom:34px;left:50%;transform:translateX(-50%);z-index:4;
+  display:flex;flex-direction:column;align-items:center;gap:8px;color:#C7AE96;font-size:0.7rem;
+  letter-spacing:0.18em;text-transform:uppercase;animation:bob 2.6s ease-in-out infinite;
+}
+.scroll-cue .icon{width:18px;height:18px;}
+@keyframes bob{0%,100%{transform:translate(-50%,0);}50%{transform:translate(-50%,8px);}}
+
+/* ============================= QUICK INFO ============================= */
+.quick-info{padding:0;border-top:1px solid rgba(247,239,227,0.08);}
+.quick-info-grid{display:grid;grid-template-columns:repeat(4,1fr);}
+.qi-item{
+  display:flex;align-items:center;gap:14px;padding:30px 28px;
+  border-right:1px solid rgba(247,239,227,0.08);
+}
+.qi-item:last-child{border-right:none;}
+.qi-item .icon{color:var(--ember-400);width:26px;height:26px;}
+.qi-item h4{font-family:var(--font-body);font-size:0.95rem;font-weight:700;color:var(--sand-50);}
+.qi-item p{font-size:0.82rem;color:#C7AE96;margin-top:2px;}
+.open-status{display:inline-flex;align-items:center;gap:6px;font-size:0.78rem;font-weight:700;margin-top:4px;}
+.open-status::before{content:'';width:7px;height:7px;border-radius:50%;}
+.open-status.is-open{color:#8FCB9B;}
+.open-status.is-open::before{background:#8FCB9B;box-shadow:0 0 8px #8FCB9B;}
+.open-status.is-closed{color:#E0A26B;}
+.open-status.is-closed::before{background:#E0A26B;}
+
+/* ============================= ABOUT ============================= */
+.about-grid{display:grid;grid-template-columns:1.05fr 0.95fr;gap:70px;align-items:center;}
+.about-copy h2{font-size:clamp(2rem,4vw,2.9rem);margin-bottom:24px;}
+.about-copy p{color:var(--ink-600);font-size:1.04rem;margin-bottom:18px;}
+.tag-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;}
+.tag-pill{
+  padding:9px 18px;border-radius:999px;font-size:0.82rem;font-weight:600;
+  background:var(--sand-100);border:1px solid var(--sand-200);color:var(--ink-900);
+}
+.tag-pill.ember{background:rgba(214,85,43,0.1);border-color:rgba(214,85,43,0.3);color:var(--ember-600);}
+.cuisine-line{margin-top:26px;font-size:0.88rem;color:var(--ink-600);font-style:italic;font-family:var(--font-display);font-size:1.05rem;}
+
+.about-visual{position:relative;border-radius:var(--radius-lg);overflow:hidden;aspect-ratio:4/5;
+  background:radial-gradient(circle at 30% 20%, var(--ember-400), var(--clay-700) 55%, var(--char-950) 100%);
+  box-shadow:var(--shadow-lg);
+}
+.about-visual .arch-frame{
+  position:absolute;inset:22px;border:1.5px solid rgba(247,239,227,0.35);
+  border-radius:200px 200px 14px 14px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding:38px 26px;
+}
+.about-visual .stat-big{font-family:var(--font-display);font-size:4rem;font-weight:700;color:var(--sand-50);line-height:1;}
+.about-visual .stat-label{color:var(--ember-200,#F4C99A);font-size:0.78rem;letter-spacing:0.18em;text-transform:uppercase;margin-top:10px;font-weight:700;}
+.about-visual .stat-sub{color:#E7D7C4;font-size:0.85rem;margin-top:18px;text-align:center;line-height:1.5;}
+
+/* ============================= SPECIALITIES ============================= */
+.spec-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;}
+.spec-card{
+  background:var(--white);border-radius:var(--radius-md);padding:36px 26px;
+  box-shadow:var(--shadow-sm);text-align:left;
+  transition:transform .15s linear, box-shadow .35s var(--ease);
+  will-change:transform;
+}
+.spec-card:hover{box-shadow:var(--shadow-md);}
+.spec-card .icon-wrap{
+  width:54px;height:54px;border-radius:14px;display:flex;align-items:center;justify-content:center;
+  background:rgba(184,146,74,0.12);color:var(--brass-400);margin-bottom:20px;
+}
+.spec-card h3{font-size:1.15rem;margin-bottom:10px;}
+.spec-card p{color:var(--ink-600);font-size:0.92rem;}
+
+/* ============================= MENU ============================= */
+.menu-intro{text-align:center;max-width:680px;margin:0 auto 44px;}
+.menu-tabs{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-bottom:50px;}
+.menu-tab-btn{
+  padding:12px 24px;border-radius:999px;font-weight:600;font-size:0.88rem;
+  border:1.5px solid var(--sand-200);color:var(--ink-600);background:var(--white);
+  transition:all .3s var(--ease);
+}
+.menu-tab-btn.active{background:var(--ember-500);border-color:var(--ember-500);color:var(--sand-50);box-shadow:0 10px 22px rgba(214,85,43,0.3);}
+.menu-tab-btn:hover:not(.active){border-color:var(--ember-400);color:var(--ember-600);}
+
+.menu-panel{display:none;}
+.menu-panel.active{display:block;animation:fadeUp .5s var(--ease);}
+@keyframes fadeUp{from{opacity:0;transform:translateY(14px);}to{opacity:1;transform:translateY(0);}}
+.menu-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px;}
+.menu-item{
+  position:relative;background:var(--white);border-radius:var(--radius-md);
+  padding:24px 24px;box-shadow:var(--shadow-sm);display:flex;align-items:center;gap:16px;
+  border:1px solid var(--sand-200);
+  transition:transform .15s linear, box-shadow .35s var(--ease), border-color .35s var(--ease);
+  will-change:transform;
+}
+.menu-item:hover{box-shadow:var(--shadow-md);border-color:var(--ember-300);}
+.veg-mark{width:15px;height:15px;border:2px solid #3C8C4A;border-radius:3px;flex-shrink:0;position:relative;}
+.veg-mark::after{content:'';position:absolute;inset:3px;background:#3C8C4A;border-radius:50%;}
+.menu-item-name{font-weight:600;font-size:1rem;}
+.signature-badge{
+  position:absolute;top:-10px;right:18px;background:linear-gradient(135deg,var(--ember-400),var(--ember-600));
+  color:var(--sand-50);font-size:0.65rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;
+  padding:5px 12px;border-radius:999px;box-shadow:0 6px 14px rgba(198,69,29,0.4);
+}
+.menu-note{text-align:center;margin-top:46px;color:var(--ink-600);font-size:0.92rem;}
+
+/* ============================= AMBIENCE ============================= */
+.ambience-wrap{display:grid;grid-template-columns:0.95fr 1.05fr;gap:64px;align-items:center;}
+.ambience-copy h2{font-size:clamp(2rem,4vw,2.9rem);color:var(--sand-50);margin-bottom:22px;}
+.ambience-copy p{color:#D8C2AE;font-size:1.03rem;}
+.ambience-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+.amb-card{
+  background:rgba(247,239,227,0.045);border:1px solid rgba(247,239,227,0.14);
+  border-radius:var(--radius-md);padding:28px 22px;
+  transition:transform .15s linear, background .35s var(--ease), border-color .35s var(--ease);
+  will-change:transform;
+}
+.amb-card:hover{background:rgba(247,239,227,0.08);border-color:rgba(232,112,46,0.4);}
+.amb-card .icon{color:var(--ember-300);width:28px;height:28px;margin-bottom:16px;}
+.amb-card h4{color:var(--sand-50);font-size:1rem;margin-bottom:6px;font-family:var(--font-body);font-weight:700;}
+.amb-card p{color:#C7AE96;font-size:0.85rem;}
+
+/* ============================= LOCATION ============================= */
+.location-wrap{display:grid;grid-template-columns:0.9fr 1.1fr;gap:60px;align-items:flex-start;}
+.location-copy p{color:var(--ink-600);margin-bottom:26px;}
+.nearby-list{display:flex;flex-direction:column;gap:4px;margin-bottom:30px;}
+.nearby-item{display:flex;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid var(--sand-200);}
+.nearby-item .icon{color:var(--ember-500);width:18px;height:18px;flex-shrink:0;}
+.nearby-item .nb-name{font-weight:600;font-size:0.96rem;}
+.nearby-item .nb-dist{margin-left:auto;font-size:0.8rem;color:var(--ink-600);font-weight:500;white-space:nowrap;}
+.map-frame{border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid var(--sand-200);}
+.map-frame iframe{width:100%;height:430px;border:0;display:block;}
+.address-card{
+  margin-top:20px;background:var(--white);border:1px solid var(--sand-200);border-radius:var(--radius-md);
+  padding:22px 26px;display:flex;align-items:flex-start;gap:14px;
+}
+.address-card .icon{color:var(--ember-500);width:20px;height:20px;margin-top:2px;}
+.address-card p{font-size:0.9rem;color:var(--ink-600);}
+
+/* ============================= REVIEWS ============================= */
+.stat-cards{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:760px;margin:0 auto 50px;}
+.stat-card{
+  background:var(--white);border-radius:var(--radius-lg);padding:42px 30px;text-align:center;
+  box-shadow:var(--shadow-sm);border:1px solid var(--sand-200);
+}
+.stat-card .stars{display:flex;justify-content:center;gap:4px;margin-bottom:14px;}
+.stat-card .stars .icon{width:16px;height:16px;color:var(--brass-400);}
+.stat-card .counter{font-family:var(--font-display);font-size:3.1rem;font-weight:700;color:var(--ink-900);line-height:1;}
+.stat-card .stat-name{margin-top:10px;font-weight:600;font-size:0.95rem;}
+.stat-card .stat-meta{margin-top:6px;font-size:0.82rem;color:var(--ink-600);}
+.praise-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;max-width:780px;margin:0 auto;}
+.praise-pill{
+  display:flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;
+  background:var(--sand-100);font-size:0.85rem;font-weight:600;color:var(--ink-900);
+}
+.praise-pill .icon{width:14px;height:14px;color:#3C8C4A;}
+.review-note{
+  max-width:600px;margin:42px auto 0;text-align:center;padding:22px 28px;
+  background:rgba(184,146,74,0.08);border-radius:var(--radius-md);border:1px dashed var(--brass-400);
+  font-size:0.88rem;color:var(--ink-600);
+}
+
+/* ============================= PERFECT FOR ============================= */
+.perfect-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;}
+.perfect-pill{
+  padding:14px 26px;border-radius:999px;font-weight:600;font-size:0.92rem;
+  background:linear-gradient(135deg, var(--sand-100), var(--sand-50));
+  border:1px solid var(--sand-200);
+  transition:transform .3s var(--ease), border-color .3s;
+}
+.perfect-pill:hover{transform:translateY(-4px);border-color:var(--ember-400);}
+
+/* ============================= SERVICES ============================= */
+.services-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:18px;}
+.service-item{
+  background:var(--white);border-radius:var(--radius-md);padding:26px 16px;text-align:center;
+  border:1px solid var(--sand-200);
+}
+.service-item .icon{color:var(--ember-500);width:26px;height:26px;margin:0 auto 14px;}
+.service-item span{font-size:0.84rem;font-weight:600;}
+
+/* ============================= CONTACT ============================= */
+.contact-wrap{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:stretch;}
+.contact-info,.contact-cta{
+  border-radius:var(--radius-lg);padding:46px 40px;
+}
+.contact-info{background:rgba(247,239,227,0.05);border:1px solid rgba(247,239,227,0.14);}
+.contact-info h3{color:var(--sand-50);font-size:1.3rem;margin-bottom:26px;}
+.ci-row{display:flex;gap:16px;margin-bottom:24px;align-items:flex-start;}
+.ci-row .icon{color:var(--ember-300);width:20px;height:20px;margin-top:3px;flex-shrink:0;}
+.ci-row h5{color:var(--sand-50);font-size:0.92rem;font-weight:700;margin-bottom:4px;}
+.ci-row p{color:#C7AE96;font-size:0.88rem;}
+.contact-cta{
+  background:linear-gradient(150deg, var(--ember-500), var(--ember-600) 70%, var(--clay-700));
+  display:flex;flex-direction:column;align-items:flex-start;justify-content:center;
+  box-shadow:0 24px 50px rgba(198,69,29,0.35);
+}
+.contact-cta h3{color:var(--sand-50);font-size:1.6rem;margin-bottom:14px;}
+.contact-cta p{color:rgba(247,239,227,0.88);margin-bottom:26px;font-size:0.95rem;}
+.contact-cta .btn-primary{background:var(--sand-50);color:var(--ember-600);box-shadow:0 12px 26px rgba(0,0,0,0.25);}
+.contact-cta .btn-primary:hover{background:var(--white);}
+.contact-cta .cta-note{margin-top:18px;font-size:0.8rem;color:rgba(247,239,227,0.7);}
+
+/* ============================= FOOTER ============================= */
+.site-footer{padding:70px 0 0;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:50px;padding-bottom:50px;border-bottom:1px solid rgba(247,239,227,0.1);}
+.footer-logo{font-family:var(--font-display);font-size:1.6rem;color:var(--sand-50);margin-bottom:14px;}
+.footer-grid p{color:#C7AE96;font-size:0.88rem;max-width:320px;}
+.footer-col h5{color:var(--sand-50);font-size:0.85rem;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:18px;}
+.footer-col ul{display:flex;flex-direction:column;gap:11px;}
+.footer-col a,.footer-col p{color:#C7AE96;font-size:0.9rem;}
+.footer-col a:hover{color:var(--ember-300);}
+.footer-bottom{display:flex;justify-content:space-between;align-items:center;padding:26px 0;flex-wrap:wrap;gap:10px;font-size:0.8rem;color:#8A7461;}
+
+/* ============================= FLOATING ============================= */
+.floating-call,.back-to-top{
+  position:fixed;right:26px;width:54px;height:54px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;z-index:90;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transform:translateY(16px) scale(0.85);
+  transition:opacity .4s var(--ease), transform .4s var(--ease);
+}
+.floating-call.visible,.back-to-top.visible{opacity:1;pointer-events:auto;transform:translateY(0) scale(1);}
+.floating-call{bottom:26px;background:linear-gradient(135deg,var(--ember-400),var(--ember-600));color:var(--sand-50);}
+.floating-call::before{
+  content:'';position:absolute;inset:0;border-radius:50%;background:var(--ember-500);
+  animation:pulse-ring 2.2s ease-out infinite;z-index:-1;
+}
+@keyframes pulse-ring{0%{transform:scale(1);opacity:0.55;}100%{transform:scale(1.7);opacity:0;}}
+.back-to-top{bottom:92px;background:var(--char-950);color:var(--ember-300);}
+.back-to-top:hover,.floating-call:hover{transform:translateY(-3px) scale(1.04);}
+
+/* ============================= RESPONSIVE ============================= */
+@media (max-width:980px){
+  .nav-menu{
+    position:fixed;inset:0 0 0 auto;width:78%;max-width:340px;height:100vh;
+    background:var(--char-950);flex-direction:column;justify-content:center;align-items:flex-start;
+    gap:30px;padding:40px;transform:translateX(100%);transition:transform .45s var(--ease);
+  }
+  .nav-menu.open{transform:translateX(0);box-shadow:-20px 0 50px rgba(0,0,0,0.4);}
+  .nav-menu a{font-size:1.2rem;}
+  .nav-toggle{display:flex;}
+  .nav-phone span{display:none;}
+  .about-grid,.ambience-wrap,.location-wrap,.contact-wrap{grid-template-columns:1fr;}
+  .ambience-wrap{gap:40px;}
+  .about-visual{order:-1;max-width:420px;margin:0 auto;}
+  .spec-grid{grid-template-columns:repeat(2,1fr);}
+  .quick-info-grid{grid-template-columns:repeat(2,1fr);}
+  .qi-item:nth-child(2){border-right:none;}
+  .qi-item{border-bottom:1px solid rgba(247,239,227,0.08);}
+  .services-grid{grid-template-columns:repeat(3,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .footer-grid > div:first-child{grid-column:1/-1;}
+}
+@media (max-width:600px){
+  section{padding:76px 0;}
+  .hero-content{padding-top:130px;}
+  .hero h1{font-size:clamp(2.6rem,13vw,3.6rem);}
+  .hero-ctas{flex-direction:column;width:100%;}
+  .hero-ctas .btn{width:100%;justify-content:center;}
+  .spec-grid{grid-template-columns:1fr;}
+  .quick-info-grid{grid-template-columns:1fr 1fr;}
+  .stat-cards{grid-template-columns:1fr;}
+  .services-grid{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr;gap:34px;}
+  .contact-info,.contact-cta{padding:32px 26px;}
+  .section-head{margin-bottom:40px;}
+}
+</style>
+</head>
+<body>
+
+<svg style="display:none" aria-hidden="true">
+  <symbol id="icon-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol>
+  <symbol id="icon-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-7.58 7-12A7 7 0 1 0 5 10c0 4.42 7 12 7 12z"/><circle cx="12" cy="10" r="2.4"/></symbol>
+  <symbol id="icon-phone" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.4 21 3 13.6 3 4.6c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1z"/></symbol>
+  <symbol id="icon-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6L22 9.3l-5 4.9 1.2 7.1L12 17.8l-6.2 3.5L7 14.2 2 9.3l7.1-.7L12 2z"/></symbol>
+  <symbol id="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></symbol>
+  <symbol id="icon-chevron-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></symbol>
+  <symbol id="icon-plate" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3.2"/></symbol>
+  <symbol id="icon-bag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="9" width="14" height="11" rx="2"/><path d="M8 9V6a4 4 0 0 1 8 0v3"/></symbol>
+  <symbol id="icon-send" viewBox="0 0 24 24" fill="currentColor"><path d="M3 11l18-8-8 18-2-7-8-3z"/></symbol>
+  <symbol id="icon-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="15" rx="2"/><line x1="4" y1="10" x2="20" y2="10"/><line x1="8" y1="3" x2="8" y2="7"/><line x1="16" y1="3" x2="16" y2="7"/></symbol>
+  <symbol id="icon-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7"/><path d="M6 10v9h12v-9"/></symbol>
+  <symbol id="icon-bell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17a7 7 0 0 1 14 0z"/><line x1="4" y1="17" x2="20" y2="17"/><line x1="10" y1="20" x2="14" y2="20"/></symbol>
+  <symbol id="icon-bread" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><ellipse cx="12" cy="12" rx="9" ry="6"/><circle cx="9" cy="11" r="0.6" fill="currentColor"/><circle cx="13" cy="13" r="0.6" fill="currentColor"/><circle cx="15" cy="10" r="0.6" fill="currentColor"/></symbol>
+  <symbol id="icon-pot" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10h14l-1.2 8.5a2 2 0 0 1-2 1.5H8.2a2 2 0 0 1-2-1.5z"/><line x1="3" y1="10" x2="21" y2="10"/><path d="M9 10V6.5a3 3 0 0 1 6 0V10"/></symbol>
+  <symbol id="icon-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21z"/><line x1="4" y1="5.5" x2="4" y2="21"/></symbol>
+  <symbol id="icon-bowl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 0 18 0"/><line x1="2" y1="12" x2="22" y2="12"/></symbol>
+  <symbol id="icon-flame" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c2 4-2 5-2 8a4 4 0 1 0 8 0c0-2-1-3-1-5 2 1 3 4 3 7a8 8 0 1 1-16 0c0-4 3-7 8-10z"/></symbol>
+  <symbol id="icon-arch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V11a7 7 0 0 1 14 0v10"/><line x1="5" y1="21" x2="19" y2="21"/></symbol>
+  <symbol id="icon-family" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3.5 20c0-3.3 2.5-6 5.5-6s5.5 2.7 5.5 6"/><circle cx="17" cy="9" r="2.3"/><path d="M14.5 20c0-3 2-5.4 4.7-5.9"/></symbol>
+  <symbol id="icon-snow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><line x1="12" y1="3" x2="12" y2="21"/><line x1="5" y1="7" x2="19" y2="17"/><line x1="19" y1="7" x2="5" y2="17"/></symbol>
+  <symbol id="icon-arrow-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"/><path d="M6 11l6-6 6 6"/></symbol>
+</svg>
+
+<header class="nav" id="siteNav">
+  <div class="container nav-inner">
+    <a href="#home" class="logo">Amritsariyat<span>Restaurant</span></a>
+    <nav class="nav-menu" id="navMenu">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#ambience">Ambience</a>
+      <a href="#location">Location</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="tel:+918875680800" class="nav-phone"><svg class="icon"><use href="#icon-phone"></use></svg><span>+91 88756 80800</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <canvas id="hero-canvas"></canvas>
+  <div class="hero-content">
+    <span class="eyebrow">Pure Vegetarian · Tandoor-Fired Punjabi</span>
+    <h1>Amritsariyat<em>Restaurant</em></h1>
+    <p class="hero-tagline">Authentic Amritsari kulchas, slow-simmered Punjabi gravies and the warmth of a Punjabi kitchen — served in the heart of Udaipur's old city, steps from City Palace.</p>
+    <div class="hero-ctas">
+      <a href="tel:+918875680800" class="btn btn-primary"><svg class="icon icon-sm"><use href="#icon-phone"></use></svg>Call to Reserve</a>
+      <a href="#menu" class="btn btn-outline">See the Menu</a>
+    </div>
+    <div class="hero-ratings">
+      <span class="r-item"><svg class="icon"><use href="#icon-star"></use></svg><b>4.5</b>&nbsp;Google · 1,650+ reviews</span>
+      <span class="r-item"><svg class="icon"><use href="#icon-star"></use></svg><b>4.3</b>&nbsp;Tripadvisor · Travelers' Choice</span>
+    </div>
+  </div>
+  <div class="scroll-cue"><span>Scroll</span><svg class="icon"><use href="#icon-chevron-down"></use></svg></div>
+</section>
+
+<!-- ============ QUICK INFO ============ -->
+<section class="quick-info dark-section">
+  <div class="container quick-info-grid">
+    <div class="qi-item">
+      <svg class="icon"><use href="#icon-clock"></use></svg>
+      <div>
+        <h4>9:45 AM – 11:00 PM</h4>
+        <span class="open-status" id="openStatus">Checking hours…</span>
+      </div>
+    </div>
+    <div class="qi-item">
+      <svg class="icon"><use href="#icon-send"></use></svg>
+      <div><h4>₹200 – ₹400</h4><p>Average per person</p></div>
+    </div>
+    <div class="qi-item">
+      <svg class="icon"><use href="#icon-pin"></use></svg>
+      <div><h4>Near City Palace</h4><p>Old City, Udaipur</p></div>
+    </div>
+    <div class="qi-item">
+      <svg class="icon"><use href="#icon-phone"></use></svg>
+      <div><h4>+91 88756 80800</h4><p>Call for reservations</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about">
+  <div class="container about-grid">
+    <div class="about-copy reveal">
+      <span class="eyebrow">Our Story</span>
+      <h2>A Taste of Amritsar in the City of Lakes</h2>
+      <p>Amritsariyat brings the soul of Punjab to Udaipur — kulchas stuffed and baked tandoor-fresh, dals simmered low and slow, and rich gravies finished the way they are back home in Amritsar. Every dish is rooted in traditional North Indian recipes, made purely vegetarian and served in generous, comforting portions.</p>
+      <p>Set within heritage-style interiors just off the Tibetan Market, it's built for unhurried family dinners, celebrations and the kind of meal that punctuates a day of sightseeing around City Palace.</p>
+      <div class="tag-row">
+        <span class="tag-pill ember">Pure Vegetarian Punjabi</span>
+        <span class="tag-pill">Family Restaurant</span>
+        <span class="tag-pill">Fine Casual Dining</span>
+      </div>
+      <p class="cuisine-line">Punjabi · North Indian · Indian · Chinese · Italian · Healthy Vegetarian Fare</p>
+    </div>
+    <div class="about-visual reveal">
+      <div class="arch-frame">
+        <span class="stat-big counter" data-count="4.5" data-decimal="true">0</span>
+        <span class="stat-label">Google Rating</span>
+        <p class="stat-sub">Rated by 1,650+ diners for its authentic Amritsari flavour and warm hospitality</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SPECIALITIES ============ -->
+<section class="alt-bg">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">What Sets Us Apart</span>
+      <h2>From the Tandoor to Your Table</h2>
+      <div class="ember-rule"></div>
+    </div>
+    <div class="spec-grid reveal-stagger">
+      <div class="spec-card tilt-card reveal" style="--i:0">
+        <div class="icon-wrap"><svg class="icon-lg"><use href="#icon-bread"></use></svg></div>
+        <h3>Amritsari Kulcha</h3>
+        <p>Our signature, stuffed and baked fresh in the tandoor — the dish guests come back for and ask for by name.</p>
+      </div>
+      <div class="spec-card tilt-card reveal" style="--i:1">
+        <div class="icon-wrap"><svg class="icon-lg"><use href="#icon-pot"></use></svg></div>
+        <h3>Rich Punjabi Gravies</h3>
+        <p>Dals and curries simmered slow and finished with ghee, just like a Punjabi home kitchen in Amritsar.</p>
+      </div>
+      <div class="spec-card tilt-card reveal" style="--i:2">
+        <div class="icon-wrap"><svg class="icon-lg"><use href="#icon-book"></use></svg></div>
+        <h3>Traditional Recipes</h3>
+        <p>Time-honoured North Indian recipes, carried forward through generations of Punjabi kitchens.</p>
+      </div>
+      <div class="spec-card tilt-card reveal" style="--i:3">
+        <div class="icon-wrap"><svg class="icon-lg"><use href="#icon-bowl"></use></svg></div>
+        <h3>Generous Portions</h3>
+        <p>Wholesome vegetarian meals served the Punjabi way — hearty, comforting and meant to be shared.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MENU ============ -->
+<section id="menu">
+  <div class="container">
+    <div class="menu-intro reveal">
+      <span class="eyebrow">Our Menu</span>
+      <h2>Crafted With Care, Served With Pride</h2>
+      <p>A curated pure-vegetarian menu spanning Punjabi classics and North Indian comfort food — ₹200–₹400 per person on average.</p>
+    </div>
+
+    <div class="menu-tabs reveal">
+      <button class="menu-tab-btn active" data-tab="tab-starters">Starters</button>
+      <button class="menu-tab-btn" data-tab="tab-mains">Main Course</button>
+      <button class="menu-tab-btn" data-tab="tab-breads">Breads</button>
+      <button class="menu-tab-btn" data-tab="tab-desserts">Desserts</button>
+      <button class="menu-tab-btn" data-tab="tab-drinks">Drinks</button>
+    </div>
+
+    <div class="menu-panel active" id="tab-starters">
+      <div class="menu-grid">
+        <div class="menu-item"><span class="veg-mark"></span><span class="menu-item-name">Paneer Tikka</span></div>
+        <div class="menu-item"><span class="veg-mark"></span><span class="menu-item-name">Hara Bhara Kebab</span></div>
+        <div class="menu-item"><span class="veg-mark"></span><span class="menu-item-name">Veg Platter</span></div>
+      </div>
+    </div>
+    <div class="menu-panel" id="tab-mains">
+      <div class="menu-grid">
+        <div class="menu-item"><span class="veg-mark"></span><span class="menu-item-name">Paneer Amritsari</span></div>
+        <div class="menu-item"><span class="veg-mark"></span><span class="menu-item-name">Paneer Patiala</span></div>
+        <div class="menu-item"><span class="veg-mark"></span><span class="menu-item-name">Paneer Butter Masala</span></div>
+        <div class="menu-item"><span class="veg-mark"></span><span class="menu-item-name">Dal Makhani</span></div>
+        <div class="menu-item"><span class="veg-mark"></span><span class="menu-item-name">Chole</span></div>
+        <div class="menu-item"><span class="veg-mark"></span><span class="menu-item-name">Amritsari Biryani</span></div>
+      </div>
+    </div>
+    <div class="menu-panel" id="tab-breads">
+      <div class="menu-grid">
+        <div class="menu-item"><span class="signature-badge">Most Loved</span><span class="veg-mark"></span><span class="menu-item-name">Amritsari Kulcha</span></div>
+        <div class="menu-item"><span class="veg-mark"></span><span class="menu-item-name">Butter Naan</span></div>
+        <div class="menu-item"><span class="veg-mark"></span><span class="menu-item-name">Garlic Naan</span></div>
+        <div class="menu-item"><span class="veg-mark"></span><span class="menu-item-name">Stuffed Kulcha</span></div>
+      </div>
+    </div>
+    <div class="menu-panel" id="tab-desserts">
+      <div class="menu-grid">
+        <div class="menu-item"><span class="veg-mark"></span><span class="menu-item-name">Ras Malai</span></div>
+        <div class="menu-item"><span class="veg-mark"></span><span class="menu-item-name">Gulab Jamun</span></div>
+      </div>
+    </div>
+    <div class="menu-panel" id="tab-drinks">
+      <div class="menu-grid">
+        <div class="menu-item"><span class="veg-mark"></span><span class="menu-item-name">Sweet Lassi</span></div>
+        <div class="menu-item"><span class="veg-mark"></span><span class="menu-item-name">Salted Lassi</span></div>
+        <div class="menu-item"><span class="veg-mark"></span><span class="menu-item-name">Masala Chaas</span></div>
+      </div>
+    </div>
+    <p class="menu-note">Full menu and current prices available in-restaurant · Call +91 88756 80800 to ask about today's specials</p>
+  </div>
+</section>
+
+<!-- ============ AMBIENCE ============ -->
+<section class="dark-section" id="ambience">
+  <div class="container ambience-wrap">
+    <div class="ambience-copy reveal">
+      <span class="eyebrow">The Experience</span>
+      <h2>Heritage You Can Feel</h2>
+      <p>Step inside to heritage-style decor and a traditional Punjabi theme, set within comfortable, air-conditioned indoor seating. It's a relaxed, elegant space built equally well for couples, families and tourist groups passing through the old city.</p>
+    </div>
+    <div class="ambience-grid reveal-stagger">
+      <div class="amb-card tilt-card reveal" style="--i:0"><svg class="icon"><use href="#icon-arch"></use></svg><h4>Heritage Decor</h4><p>Traditional Punjabi-themed interiors near City Palace.</p></div>
+      <div class="amb-card tilt-card reveal" style="--i:1"><svg class="icon"><use href="#icon-snow"></use></svg><h4>Air-Conditioned Comfort</h4><p>Cool, comfortable indoor seating year-round.</p></div>
+      <div class="amb-card tilt-card reveal" style="--i:2"><svg class="icon"><use href="#icon-family"></use></svg><h4>Family-Friendly</h4><p>Spacious tables suited to groups and celebrations.</p></div>
+      <div class="amb-card tilt-card reveal" style="--i:3"><svg class="icon"><use href="#icon-flame"></use></svg><h4>Relaxed Atmosphere</h4><p>An unhurried space to slow down after sightseeing.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LOCATION ============ -->
+<section id="location">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Find Us</span>
+      <h2>Perfectly Placed in Udaipur's Old City</h2>
+      <div class="ember-rule"></div>
+    </div>
+    <div class="location-wrap">
+      <div class="location-copy reveal">
+        <p>Opposite the Tibetan Market on Gulab Bagh Road, Amritsariyat sits right in the middle of Udaipur's most-walked sightseeing stretch — a natural stop before or after exploring the old city.</p>
+        <div class="nearby-list">
+          <div class="nearby-item"><svg class="icon"><use href="#icon-pin"></use></svg><span class="nb-name">City Palace</span><span class="nb-dist">~100–200 m</span></div>
+          <div class="nearby-item"><svg class="icon"><use href="#icon-pin"></use></svg><span class="nb-name">Gulab Bagh</span><span class="nb-dist">Walking distance</span></div>
+          <div class="nearby-item"><svg class="icon"><use href="#icon-pin"></use></svg><span class="nb-name">Lake Pichola</span><span class="nb-dist">Walking distance</span></div>
+          <div class="nearby-item"><svg class="icon"><use href="#icon-pin"></use></svg><span class="nb-name">Tibetan Market</span><span class="nb-dist">Directly opposite</span></div>
+          <div class="nearby-item"><svg class="icon"><use href="#icon-pin"></use></svg><span class="nb-name">Jagdish Chowk</span><span class="nb-dist">Walking distance</span></div>
+        </div>
+        <a href="https://www.google.com/maps/dir/?api=1&destination=Amritsariyat+Restaurant+Near+City+Palace+Udaipur" target="_blank" rel="noopener" class="btn btn-primary"><svg class="icon icon-sm"><use href="#icon-pin"></use></svg>Get Directions</a>
+      </div>
+      <div class="reveal">
+        <div class="map-frame">
+          <iframe src="https://www.google.com/maps?q=Amritsariyat+Restaurant+Near+City+Palace+Udaipur&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Amritsariyat Restaurant map location"></iframe>
+        </div>
+        <div class="address-card">
+          <svg class="icon"><use href="#icon-pin"></use></svg>
+          <p>Near City Palace, Opposite Tibetan Market, Samor Bagh, Lake Palace Marg, Gulab Bagh Road, Udaipur, Rajasthan 313004, India</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REVIEWS ============ -->
+<section class="alt-bg">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Guest Love</span>
+      <h2>Loved by Locals &amp; Travellers Alike</h2>
+      <div class="ember-rule"></div>
+    </div>
+    <div class="stat-cards reveal-stagger">
+      <div class="stat-card reveal" style="--i:0">
+        <div class="stars"><svg class="icon"><use href="#icon-star"></use></svg><svg class="icon"><use href="#icon-star"></use></svg><svg class="icon"><use href="#icon-star"></use></svg><svg class="icon"><use href="#icon-star"></use></svg><svg class="icon"><use href="#icon-star"></use></svg></div>
+        <span class="stat-big counter" data-count="4.5" data-decimal="true">0</span>
+        <p class="stat-name">Google Rating</p>
+        <p class="stat-meta">From <span class="counter" data-count="1650" data-suffix="+">0</span> reviews</p>
+      </div>
+      <div class="stat-card reveal" style="--i:1">
+        <div class="stars"><svg class="icon"><use href="#icon-star"></use></svg><svg class="icon"><use href="#icon-star"></use></svg><svg class="icon"><use href="#icon-star"></use></svg><svg class="icon"><use href="#icon-star"></use></svg><svg class="icon"><use href="#icon-star"></use></svg></div>
+        <span class="stat-big counter" data-count="4.3" data-decimal="true">0</span>
+        <p class="stat-name">Tripadvisor Rating</p>
+        <p class="stat-meta">Travelers' Choice · <span class="counter" data-count="27" data-suffix="+">0</span> reviews</p>
+      </div>
+    </div>
+    <div class="praise-grid reveal">
+      <span class="praise-pill"><svg class="icon"><use href="#icon-check"></use></svg>Delicious Punjabi Food</span>
+      <span class="praise-pill"><svg class="icon"><use href="#icon-check"></use></svg>Authentic Amritsari Taste</span>
+      <span class="praise-pill"><svg class="icon"><use href="#icon-check"></use></svg>Beautiful Interiors</span>
+      <span class="praise-pill"><svg class="icon"><use href="#icon-check"></use></svg>Friendly Service</span>
+      <span class="praise-pill"><svg class="icon"><use href="#icon-check"></use></svg>Convenient Location</span>
+      <span class="praise-pill"><svg class="icon"><use href="#icon-check"></use></svg>Clean Dining Environment</span>
+    </div>
+    <p class="review-note">Good to know: as one of the old city's most popular vegetarian spots, peak lunch and dinner hours can mean a short wait — arriving just before or after the rush makes for the most relaxed visit.</p>
+  </div>
+</section>
+
+<!-- ============ PERFECT FOR ============ -->
+<section>
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Who It's For</span>
+      <h2>Perfect For</h2>
+    </div>
+    <div class="perfect-grid reveal">
+      <span class="perfect-pill">Family Dinners</span>
+      <span class="perfect-pill">Tourists Visiting City Palace</span>
+      <span class="perfect-pill">Vegetarian Food Lovers</span>
+      <span class="perfect-pill">Punjabi Cuisine Enthusiasts</span>
+      <span class="perfect-pill">Birthday Lunches</span>
+      <span class="perfect-pill">Small Celebrations</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="alt-bg">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">At Your Service</span>
+      <h2>Everything You Need for a Great Meal</h2>
+    </div>
+    <div class="services-grid reveal-stagger">
+      <div class="service-item reveal" style="--i:0"><svg class="icon"><use href="#icon-plate"></use></svg><span>Dine-In</span></div>
+      <div class="service-item reveal" style="--i:1"><svg class="icon"><use href="#icon-bag"></use></svg><span>Takeaway</span></div>
+      <div class="service-item reveal" style="--i:2"><svg class="icon"><use href="#icon-send"></use></svg><span>Delivery</span></div>
+      <div class="service-item reveal" style="--i:3"><svg class="icon"><use href="#icon-calendar"></use></svg><span>Reservations</span></div>
+      <div class="service-item reveal" style="--i:4"><svg class="icon"><use href="#icon-home"></use></svg><span>Indoor Seating</span></div>
+      <div class="service-item reveal" style="--i:5"><svg class="icon"><use href="#icon-bell"></use></svg><span>Table Service</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="dark-section" id="contact">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Visit Us</span>
+      <h2>Come Sit by the Tandoor</h2>
+    </div>
+    <div class="contact-wrap">
+      <div class="contact-info reveal">
+        <h3>Restaurant Details</h3>
+        <div class="ci-row"><svg class="icon"><use href="#icon-pin"></use></svg><div><h5>Address</h5><p>Near City Palace, Opposite Tibetan Market, Samor Bagh, Lake Palace Marg, Gulab Bagh Road, Udaipur, Rajasthan 313004</p></div></div>
+        <div class="ci-row"><svg class="icon"><use href="#icon-clock"></use></svg><div><h5>Hours</h5><p>Open every day, 9:45 AM – 11:00 PM</p></div></div>
+        <div class="ci-row"><svg class="icon"><use href="#icon-phone"></use></svg><div><h5>Phone</h5><p>+91 88756 80800</p></div></div>
+        <div class="ci-row"><svg class="icon"><use href="#icon-send"></use></svg><div><h5>Price Range</h5><p>₹200–₹400 per person · ₹400–₹800 for two (approx.)</p></div></div>
+      </div>
+      <div class="contact-cta reveal">
+        <h3>Reserve Your Table</h3>
+        <p>Walk-ins are always welcome — call ahead for groups, birthdays and small celebrations to skip the wait.</p>
+        <a href="tel:+918875680800" class="btn btn-primary"><svg class="icon icon-sm"><use href="#icon-phone"></use></svg>Call +91 88756 80800</a>
+        <span class="cta-note">Dine-in · Takeaway · Delivery available</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer dark-section">
+  <div class="container footer-grid">
+    <div>
+      <div class="footer-logo">Amritsariyat</div>
+      <p>Authentic, pure-vegetarian Punjabi dining in the heart of Udaipur's old city — tandoor-fired kulchas, rich gravies and heritage hospitality, moments from City Palace.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Explore</h5>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#ambience">Ambience</a></li>
+        <li><a href="#location">Location</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Contact</h5>
+      <ul>
+        <li><a href="tel:+918875680800">+91 88756 80800</a></li>
+        <li><p>Near City Palace, Udaipur, Rajasthan 313004</p></li>
+        <li><p>Open daily · 9:45 AM – 11:00 PM</p></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 Amritsariyat Restaurant. All rights reserved.</span>
+    <span>Pure Vegetarian Punjabi · Udaipur</span>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top"><svg class="icon"><use href="#icon-arrow-up"></use></svg></button>
+<a href="tel:+918875680800" class="floating-call" id="floatingCall" aria-label="Call Amritsariyat Restaurant"><svg class="icon"><use href="#icon-phone"></use></svg></a>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var navMenu = document.getElementById('navMenu');
+  navToggle.addEventListener('click', function(){
+    navMenu.classList.toggle('open');
+    navToggle.classList.toggle('open');
+  });
+  document.querySelectorAll('.nav-menu a').forEach(function(link){
+    link.addEventListener('click', function(){ navMenu.classList.remove('open'); navToggle.classList.remove('open'); });
+  });
+
+  /* ---------- Sticky nav + floating buttons ---------- */
+  var nav = document.getElementById('siteNav');
+  var backToTop = document.getElementById('backToTop');
+  var floatingCall = document.getElementById('floatingCall');
+  function onScroll(){
+    var y = window.scrollY;
+    nav.classList.toggle('scrolled', y > 40);
+    var show = y > 560;
+    backToTop.classList.toggle('visible', show);
+    floatingCall.classList.toggle('visible', show);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  backToTop.addEventListener('click', function(){ window.scrollTo({ top: 0, behavior: 'smooth' }); });
+
+  /* ---------- Smooth anchor scroll with header offset ---------- */
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      var id = a.getAttribute('href');
+      if(id.length > 1){
+        var target = document.querySelector(id);
+        if(target){
+          e.preventDefault();
+          var offset = window.innerWidth < 980 ? 76 : 90;
+          var top = target.getBoundingClientRect().top + window.scrollY - offset;
+          window.scrollTo({ top: top, behavior: 'smooth' });
+        }
+      }
+    });
+  });
+
+  /* ---------- Menu tabs ---------- */
+  var tabButtons = document.querySelectorAll('.menu-tab-btn');
+  var tabPanels = document.querySelectorAll('.menu-panel');
+  tabButtons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tabButtons.forEach(function(b){ b.classList.remove('active'); });
+      tabPanels.forEach(function(p){ p.classList.remove('active'); });
+      btn.classList.add('active');
+      document.getElementById(btn.dataset.tab).classList.add('active');
+    });
+  });
+
+  /* ---------- Scroll reveal ---------- */
+  var revealEls = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('in-view');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('in-view'); });
+  }
+
+  /* ---------- Counters ---------- */
+  function animateCount(el){
+    var target = parseFloat(el.dataset.count);
+    var isDecimal = el.dataset.decimal === 'true';
+    var suffix = el.dataset.suffix || '';
+    var startTime = null;
+    function step(ts){
+      if(!startTime) startTime = ts;
+      var progress = Math.min((ts - startTime) / 1400, 1);
+      var eased = 1 - Math.pow(1 - progress, 3);
+      var val = target * eased;
+      el.textContent = (isDecimal ? val.toFixed(1) : Math.floor(val).toLocaleString('en-IN')) + suffix;
+      if(progress < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  var counters = document.querySelectorAll('.counter');
+  if('IntersectionObserver' in window){
+    var counterIO = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          animateCount(entry.target);
+          counterIO.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.5 });
+    counters.forEach(function(c){ counterIO.observe(c); });
+  } else {
+    counters.forEach(animateCount);
+  }
+
+  /* ---------- 3D tilt cards ---------- */
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!reduceMotion){
+    document.querySelectorAll('.tilt-card').forEach(function(card){
+      var intensity = 8;
+      card.addEventListener('mousemove', function(e){
+        var rect = card.getBoundingClientRect();
+        var x = e.clientX - rect.left;
+        var y = e.clientY - rect.top;
+        var rotateY = ((x / rect.width) - 0.5) * intensity;
+        var rotateX = (0.5 - (y / rect.height)) * intensity;
+        card.style.transform = 'perspective(900px) rotateX(' + rotateX + 'deg) rotateY(' + rotateY + 'deg) translateY(-6px)';
+      });
+      card.addEventListener('mouseleave', function(){
+        card.style.transform = 'perspective(900px) rotateX(0) rotateY(0) translateY(0)';
+      });
+    });
+  }
+
+  /* ---------- Open / closed status ---------- */
+  function updateOpenStatus(){
+    var el = document.getElementById('openStatus');
+    if(!el) return;
+    var now = new Date();
+    var mins = now.getHours() * 60 + now.getMinutes();
+    var openMins = 9 * 60 + 45;
+    var closeMins = 23 * 60;
+    var isOpen = mins >= openMins && mins < closeMins;
+    el.textContent = isOpen ? 'Open Now' : 'Opens at 9:45 AM';
+    el.classList.toggle('is-open', isOpen);
+    el.classList.toggle('is-closed', !isOpen);
+  }
+  updateOpenStatus();
+  setInterval(updateOpenStatus, 60000);
+
+  /* ---------- Hero 3D scene: glowing tandoor embers ---------- */
+  function initHeroScene(){
+    var canvas = document.getElementById('hero-canvas');
+    var heroSection = document.getElementById('home');
+    if(!canvas || !heroSection || typeof THREE === 'undefined') return;
+    if(!window.WebGLRenderingContext) return;
+
+    var scene = new THREE.Scene();
+    var camera = new THREE.PerspectiveCamera(42, 1, 0.1, 100);
+    camera.position.set(0, 0, 10);
+
+    var renderer;
+    try {
+      renderer = new THREE.WebGLRenderer({ canvas: canvas, alpha: true, antialias: true });
+    } catch(err) { return; }
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+
+    var width, height;
+    function resize(){
+      width = heroSection.clientWidth;
+      height = heroSection.clientHeight;
+      renderer.setSize(width, height, false);
+      camera.aspect = width / height;
+      camera.updateProjectionMatrix();
+    }
+    resize();
+    window.addEventListener('resize', resize);
+
+    scene.add(new THREE.AmbientLight(0x3a2218, 1.4));
+    var key = new THREE.PointLight(0xE8702E, 3.2, 40);
+    key.position.set(4, 3, 7);
+    scene.add(key);
+    var fill = new THREE.PointLight(0xC2451F, 1.6, 40);
+    fill.position.set(-5, -2, 5);
+    scene.add(fill);
+
+    /* Cluster of glowing tandoor embers — irregular, warm, breathing */
+    var emberGroup = new THREE.Group();
+    scene.add(emberGroup);
+
+    var emberColors = [0x3A2218, 0xC2451F, 0xD6552B, 0xE8702E, 0xF4A05F];
+    var embers = [];
+    var emberCount = 11;
+    for(var i = 0; i < emberCount; i++){
+      var col = emberColors[i % emberColors.length];
+      var mat = new THREE.MeshStandardMaterial({
+        color: col,
+        emissive: col,
+        emissiveIntensity: 0.55 + Math.random() * 0.5,
+        roughness: 0.85,
+        metalness: 0.05
+      });
+      var geo = (i % 2 === 0)
+        ? new THREE.DodecahedronGeometry(0.32 + Math.random() * 0.28, 0)
+        : new THREE.IcosahedronGeometry(0.3 + Math.random() * 0.26, 0);
+      var ember = new THREE.Mesh(geo, mat);
+
+      var theta = Math.random() * Math.PI * 2;
+      var phi = Math.acos((Math.random() * 2) - 1);
+      var radius = 1.1 + Math.random() * 1.5;
+      ember.position.set(
+        radius * Math.sin(phi) * Math.cos(theta),
+        radius * Math.sin(phi) * Math.sin(theta) * 0.7,
+        radius * Math.cos(phi) * 0.8
+      );
+      ember.userData = {
+        baseScale: 0.85 + Math.random() * 0.4,
+        pulseSpeed: 0.6 + Math.random() * 0.9,
+        pulseOffset: Math.random() * Math.PI * 2,
+        spinSpeed: (Math.random() - 0.5) * 0.6
+      };
+      ember.scale.setScalar(ember.userData.baseScale);
+      emberGroup.add(ember);
+      embers.push(ember);
+    }
+
+    /* Rising sparks */
+    var sparkCount = 110;
+    var positions = new Float32Array(sparkCount * 3);
+    var speeds = new Float32Array(sparkCount);
+    var drift = new Float32Array(sparkCount);
+    for(var s = 0; s < sparkCount; s++){
+      positions[s * 3] = (Math.random() - 0.5) * 9;
+      positions[s * 3 + 1] = (Math.random() - 0.5) * 7 - 1;
+      positions[s * 3 + 2] = (Math.random() - 0.5) * 6;
+      speeds[s] = 0.006 + Math.random() * 0.014;
+      drift[s] = (Math.random() - 0.5) * 0.004;
+    }
+    var sparkGeo = new THREE.BufferGeometry();
+    sparkGeo.setAttribute('position', new THREE.BufferAttribute(positions, 3));
+    var sparkMat = new THREE.PointsMaterial({
+      color: 0xF4A05F,
+      size: 0.045,
+      transparent: true,
+      opacity: 0.85,
+      blending: THREE.AdditiveBlending,
+      depthWrite: false
+    });
+    var sparks = new THREE.Points(sparkGeo, sparkMat);
+    scene.add(sparks);
+
+    var mouseX = 0, mouseY = 0;
+    window.addEventListener('mousemove', function(e){
+      mouseX = (e.clientX / window.innerWidth) - 0.5;
+      mouseY = (e.clientY / window.innerHeight) - 0.5;
+    });
+
+    var clock = new THREE.Clock();
+    var sparkPosArr = sparkGeo.attributes.position.array;
+
+    function animate(){
+      requestAnimationFrame(animate);
+      var t = clock.getElapsedTime();
+      var delta = clock.getDelta();
+
+      emberGroup.rotation.y += delta * 0.16;
+      emberGroup.rotation.x = Math.sin(t * 0.22) * 0.08;
+
+      for(var i = 0; i < embers.length; i++){
+        var e = embers[i];
+        var ud = e.userData;
+        var pulse = 1 + Math.sin(t * ud.pulseSpeed + ud.pulseOffset) * 0.16;
+        e.scale.setScalar(ud.baseScale * pulse);
+        e.material.emissiveIntensity = 0.55 + Math.sin(t * ud.pulseSpeed * 1.3 + ud.pulseOffset) * 0.35;
+        e.rotation.x += ud.spinSpeed * delta;
+        e.rotation.y += ud.spinSpeed * 0.7 * delta;
+      }
+
+      for(var s2 = 0; s2 < sparkCount; s2++){
+        sparkPosArr[s2 * 3 + 1] += speeds[s2];
+        sparkPosArr[s2 * 3] += drift[s2];
+        if(sparkPosArr[s2 * 3 + 1] > 4) {
+          sparkPosArr[s2 * 3 + 1] = -3.4;
+          sparkPosArr[s2 * 3] = (Math.random() - 0.5) * 9;
+        }
+      }
+      sparkGeo.attributes.position.needsUpdate = true;
+
+      camera.position.x += (mouseX * 1.3 - camera.position.x) * 0.045;
+      camera.position.y += (-mouseY * 0.9 - camera.position.y) * 0.045;
+      camera.lookAt(0, 0, 0);
+
+      renderer.render(scene, camera);
+    }
+    animate();
+  }
+
+  if(!reduceMotion){
+    try { initHeroScene(); } catch(err) { /* fail silently, CSS gradient hero still looks good */ }
+  }
+
+})();
+</script>
+</body>
+</html>
